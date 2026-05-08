@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Barra superior */
+
+.top-bar{
+    background-color: #f68b1f;
+    padding: 20px;
+    text-align: center;
+}
+
+.top-bar h1{
+    color: white;
+    font-size: 42px;
+    text-transform: lowercase;
+}
+
+/* Contenedor principal */
+
+.contenedor{
+    width: 70%;
+    margin: 40px auto;
+}
+
+/* Categoría */
+
+.categoria p{
+    color: #f68b1f;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* Título */
+
+.encabezado-noticia h2{
+    font-size: 48px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+/* Bajada */
+
+.bajada{
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Autor y fecha */
+
+.autor-fecha{
+    display: flex;
+    gap: 20px;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Imagen */
+
+figure img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+figcaption{
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+/* Contenido */
+
+.contenido p{
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.contenedor{
+    width: 65%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+article{
+    padding-bottom: 40px;
+}
+
+.contenido p{
+    margin-bottom: 35px;
+}
+
+figure img{
+    width: 100%;
+    border-radius: 5px;
+    display: block;
+}
+
+.contenido p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
